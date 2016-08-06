@@ -19,11 +19,11 @@ This step uses the server.
 }
 ```
 
-Response payload will be the same as **`GET`** /user/id, allowing you to confirm the type of user, too.
+Response payload will be the same as **`GET`** /user/id. In other words, you will get the whole user back. If the response is a failure (the success attribute is false), then the credentials are incorrect or the user does not exist.
 
 ### Step 2:
 
-This and the next step use the link server. The link server has its own url prefix: "link".
+This and the next step use the link server. The link server has its own URL prefix: "link".
 
 **`PUT`** /credentials
 

@@ -34,7 +34,7 @@ This and the next step uses the link server
 }
 ```
 
-The link server will now inject the correct headers for you and the server will never reply with HTTP 401 Unauthorized for future requests, but will still reply 403.
+The link server will now inject the correct headers for you and the server will never reply with HTTP 401 Unauthorized for future requests, but may still reply 403.
 
 ### Sign Out
 

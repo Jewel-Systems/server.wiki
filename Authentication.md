@@ -12,25 +12,27 @@ This step uses the server.
 
 **`POST`** /testauth
 
-```JSON
+```javascript
 {
-  "username" : "...",
-  "password" : "..."
+  "username" : /* id or email of user */,
+  "password" : " ... "
 }
 ```
 
-Response payload will be simple, plain, one word, `true` or `false`, no JSON.
+Response payload will be the same as **`GET`** /user/id, allowing you to confirm the type of user, too.
 
 ### Step 2:
 
-This and the next step uses the link server
+This and the next step use the link server. The link server has its own url prefix: "link".
 
 **`PUT`** /credentials
 
-```JSON
+Or, in full, localhost/link/credentials
+
+```javascript
 {
-  "username" : "...",
-  "password" : "..."
+  "username" : /* id or email of user */,
+  "password" : " ... "
 }
 ```
 
@@ -40,4 +42,4 @@ The link server will now inject the correct headers for you and the server will 
 
 **`DELETE`** /credentials
 
-The link server now forgets what credentials it was injecting, whether it had any.
+The link server now forgets what credentials it was injecting.

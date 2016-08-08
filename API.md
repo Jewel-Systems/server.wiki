@@ -2,7 +2,7 @@
 
 Endpoints are in this form unless stated otherwise:
 
-base/api/vX/resource
+domain/api/vX/resource
 
 Part                | Description
 --------------------|-----------------------

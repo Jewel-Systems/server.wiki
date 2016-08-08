@@ -18,9 +18,9 @@ Example, if the server is hosted at 192.168.0.55 , then to create a new user on 
 But in the documentation below, we will just say **`POST`** /user
 
 
-# General Response Format
+# General Format
 
-## Headers
+## Response Headers
 
 HTTP Code           | Meaning
 --------------------|--------------------
@@ -73,7 +73,7 @@ If user with id 100 exists...
         "lname" : "Henderson",
         "email" : "bob@cedar.com",
         "type" : "teacher",
-        "created_at" : "2016-07-01T13:04:03"
+        "created_at" : "2016-07-01T13:04:03Z"
   }
 }
 ```

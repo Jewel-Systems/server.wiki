@@ -6,16 +6,16 @@ base/api/vX/resource
 
 Part                | Description
 --------------------|-----------------------
-base                | Server's location or domain
+domain              | Server's location or domain
 api                 | just "api", to differentiate other views server may give in future
 vX                  | version of API, which is 1
 resource            | the RESTful resource referred to
 
-Example, to create a new user on the system, the full url to POST to may be:
+Example, if the server is hosted at 192.168.0.55 , then to create a new user on the system, the full url to POST to may be:
 
-localhost/api/v1/user
+192.168.0.55/api/v1/user
 
-Whereas in the documentation below, we will just say **`POST`** /user
+But in the documentation below, we will just say **`POST`** /user
 
 
 # General Response Format

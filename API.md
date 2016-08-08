@@ -31,7 +31,8 @@ HTTP Code           | Meaning
 ## Payload
 
 + Returned data will always be in JSON unless stated otherwise. 
-+ Dates are in ISO 8601 format, e.g.: `2016-07-01T03:04:01`
++ Dates are in ISO 8601 format with UTC tz, e.g.: `2016-07-01T03:04:01Z`
++ Feel free to give dates in ISO8601 with any timezone, e.g.: `2016-07-01T05:04:01+0200`
 
 The payload follows this structure:
 

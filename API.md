@@ -135,7 +135,7 @@ Already covered above in the example.
         "fname" : "Bob",
         "lname" : "Henderson",
         "email" : "bob@cedarhouse.co.za",
-        "type" : "teacher",
+        "type" : "teacher", // valid types: "teacher" / "student" / "admin"
         "password" : "superdude"
 }
 ```
@@ -157,4 +157,4 @@ Example: /user/card/1-5,23
 
 ### Response:
 
-The server will return a PDF having printable user cards for users 1, 2, 3, 4, 5, and 23.
+The server will return a PDF having printable user cards for users 1, 2, 3, 4, 5, and 23. <- TODO

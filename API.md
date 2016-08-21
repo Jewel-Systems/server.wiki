@@ -25,7 +25,7 @@ But in the documentation below, we will just say **`POST`** /user
 HTTP Code           | Meaning
 --------------------|--------------------
 200 OK              | The request was fine.
-401 Unauthorized    | No auth was provided.
+401 Unauthorized    | No basic auth was provided or user doesn't exist.
 403 Forbidden       | User found, but they are not privileged for the view. Example, a student requests an admin view.
 
 ## Payload
@@ -78,7 +78,7 @@ If user with id 100 exists...
 }
 ```
 
-If they did not...
+If they do not...
 
 ```javascript
 {
@@ -103,9 +103,9 @@ Already covered above in the example.
 
 **`GET`** /user
 
-#### Response:
+#### Response Example
 
-```JSON
+```javascript
 [
     {
         "id" : 100,
@@ -115,12 +115,8 @@ Already covered above in the example.
         "type" : "teacher",
         "created_at" : "2016-07-01T13:04:03"
     },
-    { 
-        "id" : 100,
-        " ... " : " ... "
-    },
     {
-        " ... "
+        /* ... */
     }
 ]
 ```
@@ -130,13 +126,12 @@ Already covered above in the example.
 **`POST`** /user
 
 ```javascript
-
 {
-        "fname" : "Bob",
-        "lname" : "Henderson",
-        "email" : "bob@cedarhouse.co.za",
-        "type" : "teacher", // valid types: "teacher" / "student" / "admin"
-        "password" : "superdude"
+    "fname" : "Bob",
+    "lname" : "Henderson",
+    "email" : "bob@cedarhouse.co.za",
+    "type" : "teacher", // valid types: "teacher" / "student" / "admin"
+    "password" : "superdude"
 }
 ```
 
@@ -148,13 +143,80 @@ You will get back their new id.
 }
 ```
 
+### Removing A User
 
-## Getting User Cards
+**`DELETE`** /user/\<id>
 
-**`GET`** /user/card/ids
+#### Example
 
-Example: /user/card/1-5,23
+`HTTP DELETE /api/v1/user/40`
 
-### Response:
+```javascript
+{
+  "data": {
+    "id": 40
+  },
+  "success": true
+}
+````
+
+### User Cards
+
+**`GET`** /user/card/\<ids>
+
+Example: `/user/card/1-5,23`
 
 The server will return a PDF having printable user cards for users 1, 2, 3, 4, 5, and 23. <- TODO
+
+## Devices
+
+### Getting All Devices
+
+**`GET`** /device
+
+#### Response Example
+
+```javascript
+[
+    {
+      "id": 1,
+      "is_active": false,
+      "serial_no": "WALALALA",
+      "type": "mac",
+      "created_at": "2016-08-21T20:41:11",
+      "loaned_by": null
+    }
+    { 
+        "id" : 2,
+        " ... " : " ... "
+    },
+    {
+        " ... "
+    }
+]
+```
+
+### Getting A Device
+
+**`GET`** /device/\<id>
+
+### Adding A Device
+
+**`POST`** /device
+
+```javascript
+{
+    "serial_no" : string, 
+    "type" : string, // examples: "mac", "camera", "megaphone"
+    "is_active" : boolean // optional, default is false
+}
+```
+
+Like adding a user, you will get back it's new id.
+
+### Removing A Device
+
+Similar to removing a user...
+
+**`DELETE`** /device/\<id>
+

@@ -220,3 +220,10 @@ Similar to removing a user...
 
 **`DELETE`** /device/\<id>
 
+### Setting Device to Active
+
+**`PUT`** /device/\<id>/active
+
+### Setting Device to Inactive
+
+**`DELETE`** /device/\<id>/active

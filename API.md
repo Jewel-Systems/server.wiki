@@ -226,5 +226,5 @@ Similar to removing a user...
 
 **`PUT`** to set is_active true, **`DELETE`** to set false. 
 
-+ their is no response data
++ there is no response data
 + id existence does not affect response

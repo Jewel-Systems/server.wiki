@@ -226,4 +226,5 @@ Similar to removing a user...
 
 **`PUT`** to set is_active true, **`DELETE`** to set false. 
 
-Will always return 200 with no payload regardless if id exists.
++ their is no response data
++ id existence does not affect response

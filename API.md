@@ -220,10 +220,10 @@ Similar to removing a user...
 
 **`DELETE`** /device/\<id>
 
-### Setting Device to Active
+### Setting Device to Active/Inactive
 
-**`PUT`** /device/\<id>/active
+/device/\<id>/active
 
-### Setting Device to Inactive
+**`PUT`** to set is_active true, **`DELETE`** to set false. 
 
-**`DELETE`** /device/\<id>/active
+Will always return 200 with no payload regardless if id exists.

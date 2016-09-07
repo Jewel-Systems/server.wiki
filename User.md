@@ -1,12 +1,12 @@
-## Getting One User
+# Getting One User
 
 Already covered in the introduction.
 
-## Getting All Users
+# Getting All Users
 
 **`GET`** /user
 
-### Response Example
+## Response Example
 
 ```javascript
 [
@@ -24,7 +24,7 @@ Already covered in the introduction.
 ]
 ```
 
-## Adding A User
+# Adding A User
 
 **`POST`** /user
 
@@ -46,11 +46,11 @@ You will get back their new id.
 }
 ```
 
-## Removing A User
+# Removing A User
 
 **`DELETE`** /user/\<id>
 
-### Example
+## Example
 
 `HTTP DELETE /api/v1/user/40`
 
@@ -63,10 +63,25 @@ You will get back their new id.
 }
 ````
 
-## User Cards
+# User Cards
 
 **`GET`** /user/card/\<ids>
 
 Example: `/user/card/1-5,23`
 
 The server will return a PDF having printable user cards for users 1, 2, 3, 4, 5, and 23. <- TODO
+
+# Privileges
+
+**`PUT`** or **`DELETE`** /user/\<id>/<type>
+
+For example, to allow user 5 to loan macs:
+
+**`PUT`** /user/5/mac
+
+To suspend her privilege to loan cameras
+
+**`DELETE`** /user/5/camera
+
+
+

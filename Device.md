@@ -1,8 +1,8 @@
-## Getting All Devices
+# Getting All Devices
 
 **`GET`** /device
 
-### Response Example
+## Response Example
 
 ```javascript
 [
@@ -24,11 +24,11 @@
 ]
 ```
 
-## Getting A Device
+# Getting A Device
 
 **`GET`** /device/\<id>
 
-## Adding A Device
+# Adding A Device
 
 **`POST`** /device
 
@@ -42,13 +42,13 @@
 
 Like adding a user, you will get back its new id.
 
-## Removing A Device
+# Removing A Device
 
 Similar to removing a user...
 
 **`DELETE`** /device/\<id>
 
-## Setting Device to Active/Inactive
+# Setting Device to Active/Inactive
 
 /device/\<id>/active
 
@@ -56,3 +56,35 @@ Similar to removing a user...
 
 + there is no response data
 + id existence does not affect response, does not matter whether device exists
+
+# Loaning
+
+## Requesting A Loan
+
+**`PUT`** /device/\<device_id>/loan/\<user_id>
+
+There are a number of possible responses if `success` is false (loan rejected). The `error` key will be a number or error code:
+
+1. The user isn't privileged to this device type.
+2. The device is already loaned by some user. The `data` key will have the user who is currently loaning it.
+3. The loan violates constraints set by reservations.
+
+Example response for error 2:
+
+**`PUT`** device/6/loan/42
+
+
+```javascript
+{
+  "success": false,
+  "error": 2,
+  "data": {
+    "id": 42,
+    "fname": "Liang-Shih",
+    "lname": "Lin"
+    "created_at": "2016-08-23T22:17:17",
+    "type": "teacher",
+    "email": "liangshihlin@cedarhouse.co.za",
+  }
+}
+```

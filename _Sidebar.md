@@ -1,3 +1,3 @@
-## [Introduction](#Introduction)
-## Resources
-### [User](#User)
+### [Introduction](#Introduction)
+### Resources
+#### [User](User)

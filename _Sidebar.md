@@ -1,3 +1,3 @@
-* #Introduction
-* #Resources
-    * ##[User](User)
+* # Introduction
+* # Resources
+    * ## [User](User)

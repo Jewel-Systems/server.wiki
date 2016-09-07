@@ -212,7 +212,7 @@ The server will return a PDF having printable user cards for users 1, 2, 3, 4, 5
 }
 ```
 
-Like adding a user, you will get back it's new id.
+Like adding a user, you will get back its new id.
 
 ### Removing A Device
 
@@ -227,4 +227,49 @@ Similar to removing a user...
 **`PUT`** to set is_active true, **`DELETE`** to set false. 
 
 + there is no response data
-+ id existence does not affect response
++ id existence does not affect response, does not matter whether device exists
+
+## Classes
+
+### Adding A Class
+
+**`POST`** /class
+
+```javascript
+{
+    "name" : string, 
+}
+```
+
+Like adding a user, you will get back its new id.
+
+### Getting All Classes
+
+**`GET`** /class
+
+Example Response:
+
+```javascript
+{
+  "data": [
+    {      
+      "id": 1,
+      "created_at": "2016-08-08T15:37:14",
+      "name": "mechanics"
+    },
+    {
+      "id": 3,
+      "created_at": "2016-09-07T13:33:07",      
+      "name": "Stephen's Rad New Course"
+    }
+  ]
+  "success": true,
+}
+```
+
+### Removing a class
+
+**`DELETE`** /class/\<id>
+
+
+

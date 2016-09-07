@@ -52,20 +52,20 @@ Example Response:
     "name": "mechanics"
     "users": [ // list of users registered to this course
       {
-        "lname": "Lin",
         "id": 42,
+        "fname": "Liang-Shih",
+        "lname": "Lin",
         "email": "liangshihlin@cedarhouse.co.za",
         "type": "teacher",
-        "created_at": "2016-08-23T22:17:17",
-        "fname": "Liang-Shih"
+        "created_at": "2016-08-23T22:17:17"
       },
       {
-        "lname": "Bacca",
         "id": 43,
+        "fname": "Chew",
+        "lname": "Bacca",
         "email": "chewie@cedarhouse.co.za",
         "type": "admin",
-        "created_at": "2016-08-24T09:22:04",
-        "fname": "Chew"
+        "created_at": "2016-08-24T09:22:04"
       }
     ],
   },

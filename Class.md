@@ -1,6 +1,4 @@
-# Classes
-
-## Adding A Class
+# Adding A Class
 
 **`POST`** /class
 
@@ -12,7 +10,7 @@
 
 Like adding a user, you will get back its new id.
 
-## Getting All Classes
+# Getting All Classes
 
 **`GET`** /class
 
@@ -36,6 +34,6 @@ Example Response:
 }
 ```
 
-## Removing a class
+# Removing a class
 
 **`DELETE`** /class/\<id>

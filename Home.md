@@ -1,1 +1,1 @@
-Welcome to the server wiki!
+# [Introduction](Introduction)

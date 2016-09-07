@@ -1,6 +1,6 @@
 ## Getting One User
 
-Already covered above in the example.
+Already covered in the introduction.
 
 ## Getting All Users
 

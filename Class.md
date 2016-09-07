@@ -42,9 +42,10 @@ Example Response:
 
 **`GET`** /class/\<id>
 
+Example Response:
+
 ```javascript
 {
-  "success": true,
   "data": {
     "id": 1,
     "created_at": "2016-08-08T15:37:14",
@@ -67,7 +68,8 @@ Example Response:
         "fname": "Chew"
       }
     ],
-  }
+  },
+  "success": true,
 }
 ```
 

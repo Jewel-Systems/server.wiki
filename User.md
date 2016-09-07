@@ -1,14 +1,12 @@
-## User
-
-### Getting One User
+## Getting One User
 
 Already covered above in the example.
 
-### Getting All Users
+## Getting All Users
 
 **`GET`** /user
 
-#### Response Example
+### Response Example
 
 ```javascript
 [
@@ -26,7 +24,7 @@ Already covered above in the example.
 ]
 ```
 
-### Adding A User
+## Adding A User
 
 **`POST`** /user
 
@@ -48,11 +46,11 @@ You will get back their new id.
 }
 ```
 
-### Removing A User
+## Removing A User
 
 **`DELETE`** /user/\<id>
 
-#### Example
+### Example
 
 `HTTP DELETE /api/v1/user/40`
 
@@ -65,7 +63,7 @@ You will get back their new id.
 }
 ````
 
-### User Cards
+## User Cards
 
 **`GET`** /user/card/\<ids>
 

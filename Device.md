@@ -84,7 +84,11 @@ Example response for error 2:
     "lname": "Lin"
     "created_at": "2016-08-23T22:17:17",
     "type": "teacher",
-    "email": "liangshihlin@cedarhouse.co.za",
+    "email": "liangshihlin@cedarhouse.co.za"
   }
 }
 ```
+
+## Returning A Loan
+
+**`DELETE`** /device/\<device_id>/loan/\<user_id>

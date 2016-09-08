@@ -73,7 +73,23 @@ If user with id 100 exists...
         "lname" : "Henderson",
         "email" : "bob@cedar.com",
         "type" : "teacher",
-        "created_at" : "2016-07-01T13:04:03Z"
+        "created_at" : "2016-07-01T13:04:03Z",
+        "loaned": [   // you also get what devices they have on loan
+          {
+            "id": 7,
+            "created_at": "2016-08-21T21:25:56",
+            "type": "mac",
+            "serial_no": "7123457",            
+            "loaned_by": 42,
+            "is_active": 55
+          }
+        ],
+        "privileges": [ // and the type of devices they are privileged to loan
+          {
+            "type": "mac"
+          }
+        ],
+
   }
 }
 ```

@@ -1,8 +1,8 @@
-# "Signing" Lateness
+# Signing Lateness
 
 **`POST`** /lateness
 
-You need to provide the datetime and user id.
+You need to provide the datetime and user id. The datetime is the time the user declares their lateness.
 
 Example:
 

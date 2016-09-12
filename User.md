@@ -73,13 +73,13 @@ The server will return a PDF having printable user cards for users 1, 2, 3, 4, 5
 
 # Privileges
 
-**`PUT`** or **`DELETE`** /user/\<id>/\<type>
+**`PUT`** or **`DELETE`** /user/\<id>/privilege/\<type>
 
 For example, to allow user 5 to loan macs:
 
-**`PUT`** /user/5/mac
+**`PUT`** /user/5/privilege/mac
 
 To suspend their privilege to loan cameras
 
-**`DELETE`** /user/5/camera
+**`DELETE`** /user/5/privilege/camera
 

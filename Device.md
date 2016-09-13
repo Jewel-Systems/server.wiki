@@ -57,6 +57,26 @@ Similar to removing a user...
 + there is no response data
 + id existence does not affect response, does not matter whether device exists
 
+# Type
+
+## Getting all unique types
+
+This is a convenience endpoint to get all unique device types.
+
+**`GET`** /device/type
+
+Example response:
+
+```javascript
+{
+  "success": true,
+  "data": [
+    "mac",
+    "camera"
+  ]
+}
+```
+
 # Loaning
 
 ## Requesting A Loan
@@ -72,7 +92,6 @@ There are a number of possible responses if `success` is false (loan rejected). 
 Example response for error 2:
 
 **`PUT`** device/6/loan/42
-
 
 ```javascript
 {

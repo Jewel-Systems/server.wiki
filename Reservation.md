@@ -29,3 +29,6 @@ Similar to loaning devices, there is an error code. If `success` is `false` and 
 
 **`GET`** /reservation
 
+# Revoking A Reservation
+
+**`DELETE`** /reservation/\<id>

@@ -87,7 +87,7 @@ There are a number of possible responses if `success` is false (loan rejected). 
 
 1. The user isn't privileged to this device type.
 2. The device is already loaned by some user. The `data` key will have the user who is currently loaning it.
-3. The loan violates constraints set by reservations.
+3. The loan is unsafe by reservations and the user isn't in any of the classes of the reservations.
 
 Example response for error 2:
 

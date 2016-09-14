@@ -23,7 +23,7 @@ Let's say a teacher with id 48 wants to reserve 10 macs from 9am to 10am for cla
 
 You will get back the new id of the reservation.
 
-Similar to loaning devices, there is an error code. If `success` is `false` and `error` is `1`, then the reservation violates  constraints set by other reservations. This can happen if, for example, the new reservation overlaps with another of the same device type and the resulting free devices would be less than zero during the overlap. The `data` attribute will contain the conflicting reservations.
+Similar to loaning devices, there is an error code. If `success` is `false` and `error` is `1`, then the reservation is unsafe. This will happen if the new reservation overlaps with others of the same device type and the resulting free devices would be less than zero during any time in the overlap. The `data` attribute will contain the conflicting reservations. If `data` is empty for an error response, then that means there are not enough active devices.
 
 # Getting All Reservations
 

@@ -65,11 +65,13 @@ You will get back their new id.
 
 # User Cards
 
-**`GET`** /user/card/\<ids>
+**`GET`** /user/card/\<ids>/pdf
 
-Example: `/user/card/1-5,23`
+Example: `/user/card/1-5,23/pdf`
 
-The server will return a PDF having printable user cards for users 1, 2, 3, 4, 5, and 23. <- TODO
+The server will return a PDF having printable user cards for users 1, 2, 3, 4, 5, and 23.
+
+The `/pdf` can be omitted to get plain html.
 
 # Privileges
 

@@ -74,11 +74,11 @@ If user with id 100 exists...
         "lname" : "Henderson",
         "email" : "bob@cedar.com",
         "type" : "teacher",
-        "created_at" : "2016-07-01T13:04:03Z",
+        "created_at" : "2016-07-01T13:04:03+00:00",
         "loaned": [   // you also get what devices they have on loan
           {
             "id": 7,
-            "created_at": "2016-08-21T21:25:56",
+            "created_at": "2016-08-21T21:25:56+00:00",
             "type": "mac",
             "serial_no": "7123457",            
             "loaned_by": 42,
@@ -90,6 +90,13 @@ If user with id 100 exists...
             "type": "mac"
           }
         ],
+        "classes": [
+            {
+                "id": 4,
+                "name": "Stephen's Rad New Course",
+                "created_at": "2016-09-07T15:44:50+00:00"
+            }
+    ]
 
   }
 }

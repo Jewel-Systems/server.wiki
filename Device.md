@@ -111,3 +111,9 @@ Example response for error 2:
 ## Returning A Loan
 
 **`DELETE`** /device/\<device_id>/loan/\<user_id>
+
+## Device Labels
+
+**`GET`** /device/card/\<device_selection>/pdf
+
++ Where `<device_selection>` is the range of ids you want labels for, such as 1-100.
